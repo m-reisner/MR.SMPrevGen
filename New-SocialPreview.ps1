@@ -20,7 +20,16 @@ param(
     [string]$Description = 'PowerShell Module for Sony BRAVIA TVs',
 
     [Parameter()]
-    [string[]]$Tags = @('PowerShell','Module','Sony','Bravia','TV','Modul','Remote-Control'),
+    [string[]]$Tags = @('PowerShell',
+                        'Module',
+                        'Sony',
+                        'Bravia',
+                        'TV',
+                        'Modul',
+                        'Remote-Control',
+                        'Windows',
+                        'Linux',
+                        'macOS'),
 
     # ---- Output / Layout ----
     [Parameter()]
